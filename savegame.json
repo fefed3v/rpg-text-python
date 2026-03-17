@@ -1,0 +1,11 @@
+{
+  "name": "Fernando",
+  "surname": "Herick",
+  "class": "Guerreiro",
+  "health": 98,
+  "max_health": 130,
+  "attack": 12,
+  "level": 1,
+  "xp": 15,
+  "inventory": []
+}
